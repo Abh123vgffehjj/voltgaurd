@@ -1,0 +1,10 @@
+# Libraries required for the VoltGuard ESP32 sketch.
+# If you're using the Wokwi VS Code extension or the Wokwi website's
+# "Library Manager", install these exact libraries:
+
+ArduinoJson        # by Benoit Blanchon - used to build the JSON we send to the backend
+Adafruit GFX Library    # by Adafruit - required by the OLED library
+Adafruit SSD1306   # by Adafruit - drives the small OLED status screen
+
+# WiFi.h and HTTPClient.h ship built-in with the ESP32 board package,
+# you do not need to install them separately.

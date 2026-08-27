@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+:root {
+  /* --- Palette: light utility-control-room, no navy --- */
+  --bg: #f5f6f1;
+  --panel: #ffffff;
+  --panel-raised: #fbfbf8;
+  --border: #dcdfd5;
+  --ink: #1b211e;
+  --muted: #6b756e;
+
+  --safe: #1e7b4d;
+  --safe-bg: #e7f4ec;
+  --danger: #c23b22;
+  --danger-bg: #fbe9e5;
+  --warning: #c97f0a;
+  --warning-bg: #fbf1e0;
+  --steel: #4a5a63;
+  --steel-bg: #eaeeef;
+
+  --radius: 10px;
+  --shadow: 0 1px 2px rgba(27, 33, 30, 0.06), 0 1px 12px rgba(27, 33, 30, 0.04);
+
+  --font-ui: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-data: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+select,
+input {
+  font-family: inherit;
+}
+
+a {
+  color: var(--steel);
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 2px solid var(--steel);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
