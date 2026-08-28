@@ -84,7 +84,6 @@
   "connections": [
     ["esp32:D14", "btn_tension:1.l", "black", ["v0"]],
     ["btn_tension:2.l", "esp32:GND.1", "black", ["v0"]],
-    ["esp32:3V3", "btn_tension:1.r", "red", ["v0"]],
 
     ["pot_voltage:SIG", "esp32:34", "green", ["v0"]],
     ["pot_voltage:VCC", "esp32:3V3", "red", ["v0"]],
