@@ -171,8 +171,8 @@ This is the step where the simulated world meets the real world.
 
 1. In `sketch.ino`, find the lines near the top:
    ```cpp
-   const char* BACKEND_DATA_URL  = "https://your-backend-url.onrender.com/api/devices/data";
-   const char* BACKEND_FAULT_URL = "https://your-backend-url.onrender.com/api/faults";
+   const char* BACKEND_DATA_URL  = "https://voltgaurd.onrender.com/api/devices/data";
+   const char* BACKEND_FAULT_URL = "https://voltgaurd.onrender.com/api/faults";
    ```
 2. Replace `your-backend-url.onrender.com` with your **actual** Render URL once you've deployed it in Step 9. (For now, while testing locally, this won't reach your `localhost` backend — Wokwi runs in the cloud, not on your machine, so it can't see `localhost`. You must deploy the backend first before this step will actually deliver data.)
 3. **Important honesty note about Wokwi's networking:** the free browser-based Wokwi simulator connects to the internet through a shared, best-effort network called `Wokwi-GUEST`. It supports real outbound HTTPS requests (which is what lets this project work end-to-end), but it can occasionally be slower or less reliable than a real WiFi connection. If a request fails, the ESP32 code is written to simply log it and carry on — the local safety action never depends on it succeeding.

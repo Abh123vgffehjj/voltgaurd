@@ -37,8 +37,8 @@ const char* WIFI_PASSWORD = "";
 
 // Replace this with your real backend URL once it's deployed on Render.
 // Example: "https://voltguard-backend.onrender.com/api/devices/data"
-const char* BACKEND_DATA_URL  = "https://your-backend-url.onrender.com/api/devices/data";
-const char* BACKEND_FAULT_URL = "https://your-backend-url.onrender.com/api/faults";
+const char* BACKEND_DATA_URL  = "https://voltgaurd.onrender.com/api/devices/data";
+const char* BACKEND_FAULT_URL = "https://voltgaurd.onrender.com/api/faults";
 
 // This device's identity - matches what the dashboard will show.
 const char* DEVICE_ID = "VG-001";
@@ -89,6 +89,12 @@ SystemState currentState = STATE_SAFE;
 
 unsigned long lastSendTime = 0;
 const unsigned long SEND_INTERVAL_MS = 5000; // send a heartbeat every 5s
+
+void connectWiFi();
+void applyState();
+void updateOled();
+void sendDeviceData(int rawVoltage);
+void sendFaultEvent();
 
 // ---------------------------------------------------------
 // 5. HARDWARE INTERRUPT
